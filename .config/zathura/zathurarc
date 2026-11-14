@@ -40,3 +40,11 @@ set recolor                     "false"
 set selection-clipboard clipboard
 set page-thumbnail-size 16777216
 set page-cache-size	32
+
+# Movement
+map j		navigate next
+map k		navigate previous
+map J		scroll down
+map K		scroll up
+set scroll-page-aware true
+set scroll-step 120
