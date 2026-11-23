@@ -46,5 +46,4 @@ map j		navigate next
 map k		navigate previous
 map J		scroll down
 map K		scroll up
-set scroll-page-aware true
 set scroll-step 120
