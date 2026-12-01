@@ -9,7 +9,7 @@ if [[ ! $(which swayidle 2>/dev/null) ]]; then
 fi
 
 choices=("suspend" "poweroff" "reboot" "lock" "lock and suspend")
-choice=$(printf "%s\n" "${choices[@]}" | fuzzel -d --prompt "🔌: ")
+choice=$(printf "%s\n" "${choices[@]}" | fuzzel -d --prompt "POW: ")
 
 if test "$choice" = lock; then
 	$(dirname $0)/lock.sh
